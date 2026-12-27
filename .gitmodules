@@ -55,7 +55,7 @@
 [submodule "wickraimpact"]
 	path = wickraimpact
 	url = https://github.com/wickra-lib/wickra-impact
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickraproof"]
 	path = wickraproof
