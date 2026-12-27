@@ -10,7 +10,7 @@
 [submodule "wickrabacktest"]
 	path = wickrabacktest
 	url = https://github.com/wickra-lib/wickra-backtest
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickrabenchmark"]
 	path = wickrabenchmark
