@@ -15,7 +15,7 @@
 [submodule "wickrabenchmark"]
 	path = wickrabenchmark
 	url = https://github.com/wickra-lib/wickra-benchmark
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickracompile"]
 	path = wickracompile
@@ -25,7 +25,7 @@
 [submodule "wickracopilot"]
 	path = wickracopilot
 	url = https://github.com/wickra-lib/wickra-copilot
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickradarwin"]
 	path = wickradarwin
@@ -50,7 +50,7 @@
 [submodule "wickragym"]
 	path = wickragym
 	url = https://github.com/wickra-lib/wickra-gym
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickraimpact"]
 	path = wickraimpact
@@ -75,7 +75,7 @@
 [submodule "wickrashazam"]
 	path = wickrashazam
 	url = https://github.com/wickra-lib/wickra-shazam
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickrastrategyci"]
 	path = wickrastrategyci
