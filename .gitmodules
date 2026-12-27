@@ -30,7 +30,7 @@
 [submodule "wickradarwin"]
 	path = wickradarwin
 	url = https://github.com/wickra-lib/wickra-darwin
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickraexchange"]
 	path = wickraexchange
@@ -45,7 +45,7 @@
 [submodule "wickragenome"]
 	path = wickragenome
 	url = https://github.com/wickra-lib/wickra-genome
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickragym"]
 	path = wickragym
@@ -65,12 +65,12 @@
 [submodule "wickraradar"]
 	path = wickraradar
 	url = https://github.com/wickra-lib/wickra-radar
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickrascreener"]
 	path = wickrascreener
 	url = https://github.com/wickra-lib/wickra-screener
-	branch = v0.3.3
+	branch = v0.3.4
 	subdir = bindings/r
 [submodule "wickrashazam"]
 	path = wickrashazam
@@ -90,12 +90,12 @@
 [submodule "wickraterminal"]
 	path = wickraterminal
 	url = https://github.com/wickra-lib/wickra-terminal
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickratimemachine"]
 	path = wickratimemachine
 	url = https://github.com/wickra-lib/wickra-timemachine
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickraverify"]
 	path = wickraverify
