@@ -40,7 +40,7 @@
 [submodule "wickrafeaturestore"]
 	path = wickrafeaturestore
 	url = https://github.com/wickra-lib/wickra-feature-store
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickragenome"]
 	path = wickragenome
@@ -80,7 +80,7 @@
 [submodule "wickrastrategyci"]
 	path = wickrastrategyci
 	url = https://github.com/wickra-lib/wickra-strategy-ci
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickrasynth"]
 	path = wickrasynth
@@ -100,7 +100,7 @@
 [submodule "wickraverify"]
 	path = wickraverify
 	url = https://github.com/wickra-lib/wickra-verify
-	branch = v0.2.3
+	branch = v0.2.4
 	subdir = bindings/r
 [submodule "wickraxray"]
 	path = wickraxray
